@@ -160,6 +160,18 @@ span.highlight {
   object-fit: contain;
 }
 
+.pub-thumb {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+.pub-summary {
+  margin: 6px 0 0 0;
+  color: #6b7684;
+}
+
 .entry-list {
   margin: 4px 0 0 0;
   padding-left: 18px;
@@ -563,6 +575,11 @@ html {
 
   .entry-list li {
     margin-bottom: 6px;
+  }
+
+  .pub-thumb {
+    width: 200px;
+    margin-bottom: 10px;
   }
 
   .awards-grid {
